@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+
+
+
+nav{
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 16px;
+    
+
+}
+ a{
+    text-decoration: none;
+    color:#575757;
+    font-size: 10px;
+}    
+
+.btn{
+    background-color:#1D4ED8;
+    border-style: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 12px;
+    
+    
+    
+}
+
+header{
+    background-image:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url(" ./assets/banner.jpg");
+    height:90vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.main-header{
+    text-align: center;
+    color: #FFFFFF;
+}
+.header-content{
+    padding-top: 120px;
+}
+
+h1{
+    font-size: 40px;
+}
+
+p{
+    font-size: 12px;
+    padding-top: 6px;
+    margin-left: 26px;
+    /* padding-bottom: 250px; */
+    
+}
+.content h2{
+    text-align: center;
+    padding: 25px 35px;
+    color:#000102;
+    font-size: 30px;
+}
+
+.container{
+    width: 1000px;
+    margin: auto;
+}
+
+.parent{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 25px;
+}
+.blog-image{
+      max-width: 100%;
+}
+
+.text p{
+    color: #2563EB;
+
+}
+.text h3{
+    color: #0D1B2A;
+    margin-left: 22px;
+    padding-top: 4px;
+}
+.text h6{
+    color:#575757;
+    margin-left: 22px;
+    padding-top: 4px;
+}
+
+
+/* Secure Your Spot area code start */
+.first-content{
+     margin-top: 70px;
+     text-align: center;
+}
+.first-content p{
+    margin-right: 50px;
+}
+.secure-container{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+
+.heading-1{
+    font-size: 30px;
+    margin-left: 20px;
+    padding:8px 0;
+    
+}
+.heading-6{
+    margin-left:20px;
+}
+.card-1{
+    background-color: #FFFFFF;
+
+}
+.card-2{
+    background-color:black;
+    color: #979494;
+    margin-top: 30px;
+}
+.card-3{
+    background-color: #F8F9FB;
+}
+        
+
+button{
+    border:1px solid ;
+    color:  #4c9cf7;
+    margin:25px 36px;
+    padding: 5px 20px;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+}
+
+    
+
+
+    
+    
+    
+    
+    
+
+
+
+
+
+
+
